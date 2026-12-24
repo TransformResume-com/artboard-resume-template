@@ -10,6 +10,14 @@
 
 A one-page A4 resume for UI designers, visual designers and product designers in Italy and Portugal. An oversized name sets the tone, dates sit in a quiet left column, and each selected project carries a one-line problem and outcome. Near-black type with a single lilac accent, no photo, no images, clear in black and white and easy for applicant tracking systems.
 
+## Who this is for
+
+A one-page A4 resume for UI designers, visual designers and product designers in Italy and Portugal.
+
+## Keywords
+
+Artboard resume template, Artboard resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
